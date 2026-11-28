@@ -166,7 +166,7 @@
   .community-stats strong{min-width:0;font-size:clamp(24px,7vw,34px);line-height:1;white-space:nowrap}
   .community-stats strong+span{margin:0;font-size:11px;gap:5px;white-space:nowrap}
 }
-#about,#events,#community{scroll-margin-top:88px}
+#about,#events,#community,#cfp{scroll-margin-top:88px}
 @media(max-width:700px){
   .gallery-hand{height:500px;overflow:visible}
   .gallery-description{padding-top:20px}
