@@ -23,7 +23,7 @@ export const teamMembers: TeamMember[] = [
     },
     {
       name: "Jai Saravanan",
-      link: "https://www.linkedin.com/in/jai-saravanan-dev/",
+      link: "https://www.linkedin.com/in/jaisaravanan-dev/",
       image: "/team/jai-saravanan.jpeg",
     },
     {

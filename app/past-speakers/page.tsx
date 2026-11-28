@@ -39,7 +39,7 @@ const speakers: Speaker[] = [
   { name: "Nikhil Kumaran S", role: "Senior Software Engineer", organization: "Snowflake", image: "/images/past-speaker/nikhil.webp", linkedin: "https://www.linkedin.com/in/nikhilkumaran/" },
   { name: "Dhanush Kandhan", role: "Product Engineer", organization: "letRetro Inc.", image: "/images/past-speaker/dhanush-kandhan.webp", linkedin: "https://www.linkedin.com/in/dhanushkandhan/" },
   { name: "Arun Kumar V", role: "AI/ML Engineer", organization: "Tiger Analytics", image: "/images/past-speaker/arun-kumar-v.webp", linkedin: "https://www.linkedin.com/in/arunkumarvallal/" },
-  { name: "Jai Saravanan", role: "Senior Software Engineer", organization: "Walmart", image: "/images/past-speaker/jai-saravanan.webp", linkedin: "https://www.linkedin.com/in/jai-saravanan-dev/" },
+  { name: "Jai Saravanan", role: "Senior Software Engineer", organization: "Walmart", image: "/images/past-speaker/jai-saravanan.webp", linkedin: "https://www.linkedin.com/in/jaisaravanan-dev/" },
   {"name": "Joel Sameul Raj", "role": "Software Engineer", "organization": "Microsoft (Azure Team)", "image": "/images/past-speaker/joel-raj-portrait.webp", "linkedin": "https://www.linkedin.com/in/useeffects/", "atEvent": false},
   {"name": "Ragav Kumar V", "role": "Corporate Trainer & Mentor", "organization": "Self-employed", "image": "/images/past-speaker/ragav-kumar-v.webp", "linkedin": "https://www.linkedin.com/in/ragavkumarv/", "atEvent": false},
   { name: "Hari Prasanth S (Namma Hari)", role: "Founder", organization: "Mahathaan", image: "/images/past-speaker/namma-hari.webp", linkedin: "https://www.linkedin.com/in/nammahari/" },
