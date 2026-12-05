@@ -1,10 +1,11 @@
 import { GridCard } from "@/components/ui/grid-card";
 import { cn } from "@/lib/utils";
 
-interface SectionItem {
+export interface SectionItem {
   name: string;
   image: string;
   link: string;
+  objectFit?: "contain" | "cover";
 }
 
 interface SectionGridProps {
@@ -23,7 +24,7 @@ export function SectionGrid({ title, items, className, gridClassName, cardClassN
       <Tag className={cn("mb-8 text-2xl font-bold", headingClassName)}>{title}</Tag>
       <div className={cn("grid grid-cols-2 gap-4 xl:grid-cols-4", gridClassName)}>
         {items.map((item) => (
-          <GridCard key={item.name} title={item.name} image={item.image} link={item.link} className={cardClassName} />
+          <GridCard key={item.name} title={item.name} image={item.image} link={item.link} className={cardClassName} objectFit={item.objectFit} />
         ))}
       </div>
     </div>
